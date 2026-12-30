@@ -1,8 +1,7 @@
 # EchoClient 1.21.11 -> 26.3 port status
 
-Repo: https://github.com/akashwastakenfr/EchoClient-26.3
-Local: C:\Users\akash\EchoClient-26.3
-Original source: C:\Users\akash\Downloads\EchoClientSrc\EchoClientSrc (untouched)
+Repo: https://github.com/148x/EchoClient-26.3
+Original source: EchoClientSrc (1.21.11 Yarn, untouched)
 
 ## STATUS: PORT COMPLETE — compiles, builds, boots with mod loaded
 
